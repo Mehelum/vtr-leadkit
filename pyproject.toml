@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vtr-leadkit"
+version = "0.1.0"
+description = "Local-first lead validation and duplicate review for CSV and Excel imports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["phonenumbers>=9,<10"]
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1.5,<4", "defusedxml>=0.7.1,<1"]
+
+[project.scripts]
+vtr-leadkit = "vtr_leadkit.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Mehelum/vtr-leadkit"
+Issues = "https://github.com/Mehelum/vtr-leadkit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

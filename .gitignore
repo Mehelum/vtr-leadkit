@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+.env
+.env.*
+*.xlsx
+*.xls
+*.csv
+*.json
+!examples/synthetic-leads.csv

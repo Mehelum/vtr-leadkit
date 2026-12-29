@@ -1,0 +1,6 @@
+name,phone,email,country
+Example A,+12025550100,alpha@example.com,US
+Example B,202-555-0100,beta@example.com,US
+Example C,not-a-number,beta@EXAMPLE.COM,US
+Example D,,,
+Example E,+442079460123,epsilon@example.com,GB
